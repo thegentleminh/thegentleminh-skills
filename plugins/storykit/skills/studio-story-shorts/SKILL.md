@@ -18,6 +18,8 @@ Talk to the user in Vietnamese. `<project>` is the folder of the current video (
 
 **One computer per Pass code.** The server counts computers by an install id: `sha256("blocky-storykit|" + the OS machine id)` (Windows MachineGuid, macOS IOPlatformUUID, Linux /etc/machine-id, else a random id saved once in `~/.storykit/install-id`). Only that hash is sent, never a hardware id, user name or path. Claude Code sends it in the `X-StoryKit-Install` header (`.mcp.json` `headersHelper`). As a backup, run `SYNC install-id` once per session (section 3) and pass its output as `install_id` on every Pass tool call, `pass_status` included. If it fails, call without it.
 
+**Google Antigravity (trial).** The same skill runs in Antigravity as a plugin installed by `scripts/antigravity_setup.py` (the Pass server appears as `storykit-pass`, the Pass code sits in `~/.gemini/config/plugins/storykit/mcp_config.json`, put there by the user). There: never open Roblox Studio with a command (Antigravity runs commands on a hidden desktop, where Studio can't come to the front and records at 15 fps); ask the user to open the place themselves. Where this file says `/plugin` or `/mcp`, tell the user to re-run the setup script and restart Antigravity instead.
+
 ## 1. Connection check (start of every run, and whenever the user types "kiểm tra kết nối")
 
 Call `list_roblox_studios`, then `pass_status`, then check the machine: `python --version` (3.10+), `ffmpeg -version`, and `python -c "import numpy, cv2, faster_whisper"`. Report in Vietnamese, one line per connection.
