@@ -5,7 +5,7 @@ description: Blocky StoryKit - make a Vietnamese "Ở thế giới này… / Ở
 
 # Blocky StoryKit: Studio Story Shorts
 
-Unofficial tool for Roblox Studio creators. **Không liên kết với Roblox Corporation.** We sell the workflow and the craft, never assets: every model, clothing item, sky, decal and animation is a free or catalogue item loaded **by ID inside your own Studio**. Nothing is downloaded out of Roblox or re-uploaded.
+**Unofficial; not affiliated with or endorsed by Roblox.** Công cụ không chính thức; không liên kết với Roblox và không được Roblox xác nhận hay bảo trợ. Videos made with it must follow the Roblox Terms of Use and Community Standards and must not suggest that Roblox endorses them (no Roblox logo on covers, no "official" wording). Video bạn làm phải tuân theo Điều khoản sử dụng và Tiêu chuẩn cộng đồng của Roblox, và không được ngụ ý là Roblox xác nhận hay bảo trợ video đó (không đặt logo Roblox lên ảnh bìa, không ghi "chính thức"). We sell the workflow and the craft, never assets: every model, clothing item, sky, decal and animation is a free or catalogue item loaded **by ID inside your own Studio**. Nothing is downloaded out of Roblox or re-uploaded.
 
 This plugin is the **starter**. The full method (the steps, references, tools and Studio modules) comes from the **Blocky StoryKit Pass** server and is saved in the project at `<project>/.storykit/method/`. Every run: connection check → sync → read `.storykit/method/METHOD.md` and follow it.
 

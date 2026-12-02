@@ -2,7 +2,7 @@
 
 Blocky StoryKit giúp bạn làm video Short kể chuyện kiểu "Ở thế giới này…" (dọc 9:16, 2-2,5 phút), quay ngay trong Roblox Studio của bạn: từ ý tưởng, kịch bản, dựng cảnh, nhân vật diễn, quay, đến phụ đề, nhạc và xuất video.
 
-Công cụ không chính thức dành cho người làm nội dung trên Roblox Studio. **Không liên kết với Roblox Corporation.** Blocky StoryKit không bán asset nào: mọi mô hình, quần áo, bầu trời, hoạt ảnh đều là đồ miễn phí hoặc đồ trong catalogue, được tải bằng ID ngay trong Studio của bạn.
+**Công cụ không chính thức; không liên kết với Roblox và không được Roblox xác nhận hay bảo trợ.** (Unofficial; not affiliated with or endorsed by Roblox.) Video bạn làm phải tuân theo Điều khoản sử dụng và Tiêu chuẩn cộng đồng của Roblox, và không được ngụ ý là Roblox xác nhận hay bảo trợ video đó (không đặt logo Roblox lên ảnh bìa, không ghi "chính thức"). Blocky StoryKit không bán asset nào: mọi mô hình, quần áo, bầu trời, hoạt ảnh đều là đồ miễn phí hoặc đồ trong catalogue, được tải bằng ID ngay trong Studio của bạn.
 
 ## 1. Bạn cần gì
 

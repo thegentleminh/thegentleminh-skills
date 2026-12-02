@@ -5,7 +5,7 @@ description: Install Roblox Studio and connect it to Claude Code through Roblox'
 
 # Blocky StoryKit Free: Roblox Studio + Claude Code setup
 
-Unofficial guide for Studio creators. **Không liên kết với Roblox Corporation.** This skill only gets Roblox Studio installed and connected to Claude Code. It does not make videos.
+**Unofficial; not affiliated with or endorsed by Roblox.** Công cụ không chính thức; không liên kết với Roblox và không được Roblox xác nhận hay bảo trợ. Videos made with it must follow the Roblox Terms of Use and Community Standards and must not suggest that Roblox endorses them (no Roblox logo on covers, no "official" wording). Video bạn làm phải tuân theo Điều khoản sử dụng và Tiêu chuẩn cộng đồng của Roblox, và không được ngụ ý là Roblox xác nhận hay bảo trợ video đó (không đặt logo Roblox lên ảnh bìa, không ghi "chính thức"). This skill only gets Roblox Studio installed and connected to Claude Code. It does not make videos.
 
 Talk to the user in Vietnamese, one step at a time. After each step, check it worked before moving on. Save progress to `storykit-setup.json` in the current folder so a restart can pick up where it stopped.
 

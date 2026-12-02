@@ -1,6 +1,6 @@
 # Blocky StoryKit Free: Cài Roblox Studio và kết nối với Claude Code
 
-Hướng dẫn không chính thức cho người làm nội dung trên Roblox Studio. **Không liên kết với Roblox Corporation.**
+**Công cụ không chính thức; không liên kết với Roblox và không được Roblox xác nhận hay bảo trợ.** (Unofficial; not affiliated with or endorsed by Roblox.) Video bạn làm phải tuân theo Điều khoản sử dụng và Tiêu chuẩn cộng đồng của Roblox, và không được ngụ ý là Roblox xác nhận hay bảo trợ video đó (không đặt logo Roblox lên ảnh bìa, không ghi "chính thức").
 
 Sổ tay này giúp bạn cài Roblox Studio và kết nối nó với Claude Code, để Claude có thể làm việc trực tiếp trong Studio của bạn. Mỗi bước có câu lệnh mẫu để bạn dán vào Claude Code.
 
